@@ -1,5 +1,7 @@
 # Notes so far
 
+https://github.com/dannen/kudo3dbean/wiki/First-try-notes
+
 ## Links:
 
 ### James Kao's videos on his Kudo3d Bean
