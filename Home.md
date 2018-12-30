@@ -85,6 +85,8 @@ https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 LCD Sharp LS055R1SX04
 http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html
 
+Similar UV LEDs
+https://www.aliexpress.com/item/3W-3535-10W-5050-SemiLEDs-Led-UV-Purple-365nm-405nm-420nm-Lamp-Light-Diode-LED-phosphor/32950794604.html
 
 ## Misc
 
@@ -107,3 +109,7 @@ https://www.kudo3d.com/bean-3d-printer/
 
 Kudo3d Forums
 https://forum.kudo3d.com/
+
+NanoDLP Helper Spreadsheet for DLP 3D printing
+https://ameralabs.com/blog/nanodlp-helper
+
