@@ -53,6 +53,16 @@ http://192.168.31.11/
 
 The Bean filesystem appears to be a custom version of octoprint.
 
+I determined this by mounting the dd image of the OS.
+
+The internal partitions are offset as follows:
+
+4194304 bytes  for partition 1
+62914560 bytes for partition 2
+
+mkdir -p /mnt/kudo_1 /mnt/kudo_2
+mount -o loop,offset=4194304 kudo3dbean.dd /mnt/kudo_1
+mount -o loop,offset=62914560 kudo3dbean.dd /mnt/kudo_2
 
 
 
