@@ -78,8 +78,19 @@ https://store.arduino.cc/usa/arduino-mega-2560-rev3
 Raspberry Pi B
 https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 
+LCD Sharp LS055R1SX04
+http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html
+
 
 ## Misc
 
 Initial Kudo3d Bean Video
 https://youtu.be/dzNw0dN-rck
+
+Kickstarter
+https://www.kickstarter.com/projects/kudo3d/bean-3d-printer-the-ultimate-consumer-sla-3d-print
+https://www.kickstarter.com/projects/kudo3d/bean-3d-printer-the-ultimate-consumer-sla-3d-print/updates
+
+Indiegogo
+https://www.indiegogo.com/projects/bean-the-ultimate-consumer-sla-3d-printer
+https://www.indiegogo.com/projects/bean-the-ultimate-consumer-sla-3d-printer#/updates/all
