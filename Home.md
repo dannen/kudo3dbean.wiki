@@ -8,7 +8,15 @@ https://youtu.be/fclI11Q5GzM
 
 https://youtu.be/eRfD0SMpf2c
 
+## Software options
 
+https://www.chitubox.com/
+
+https://www.nanodlp.com/
+
+https://octoprint.org/
+
+https://www.wanhaouniversity.com/
 
 ## Kudo3d Bean instructional videos
 
@@ -45,6 +53,31 @@ https://youtu.be/A2ocaG44tDE
 
 Linear Guide Calibration
 https://youtu.be/NncNbRYhm2I
+
+## Known internal hardware for the Bean
+
+RAMPS 1.4 board
+https://reprap.org/wiki/RAMPS_1.4
+
+Pololu Stepper Motor Driver
+https://www.pololu.com/category/120/stepper-motor-drivers
+https://reprap.org/wiki/Pololu_stepper_driver_board
+
+HDMI to DSI board
+Toshiba TC358870
+https://toshiba.semicon-storage.com/info/docget.jsp?did=28743&prodName=TC358870XBG
+https://toshiba.semicon-storage.com/us/product/assp/interface-bridge/detail.TC358870XBG.html
+
+Chinese Variant
+https://www.alibaba.com/product-detail/1-39-inch-OLED-400x400-dual_60703233869.html?spm=a2700.7724838.2017115.49.7fab5aaa0O7YGR
+https://www.alibaba.com/product-detail/3840-2160-4K-HDMI-to-DSI_60706236703.html?spm=a2700.7724838.2017115.252.7fab5aaa0O7YGR
+
+Arduino Mega 2560
+https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
+Raspberry Pi B
+https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
+
 
 ## Misc
 
