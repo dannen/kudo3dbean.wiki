@@ -113,3 +113,11 @@ https://forum.kudo3d.com/
 NanoDLP Helper Spreadsheet for DLP 3D printing
 https://ameralabs.com/blog/nanodlp-helper
 
+## Resins
+
+Kudo3d
+https://www.kudo3d.com/product-category/resin/bean-resin
+
+Monocure3d
+https://www.monocure3d.com.au/3d-printing-resin-products-s/103.htm
+
