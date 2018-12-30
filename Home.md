@@ -1,6 +1,10 @@
 # Notes so far
 
+Basic first try notes
 https://github.com/dannen/kudo3dbean/wiki/First-try-notes
+
+Getting it running under Linux and cloning the SD card OS
+https://github.com/dannen/kudo3dbean/wiki/OS-notes
 
 ## Links:
 
