@@ -94,3 +94,12 @@ https://www.kickstarter.com/projects/kudo3d/bean-3d-printer-the-ultimate-consume
 Indiegogo
 https://www.indiegogo.com/projects/bean-the-ultimate-consumer-sla-3d-printer
 https://www.indiegogo.com/projects/bean-the-ultimate-consumer-sla-3d-printer#/updates/all
+
+Facebook Group
+https://www.facebook.com/groups/795601913965830/
+
+Kudo3d Bean Page
+https://www.kudo3d.com/bean-3d-printer/
+
+Kudo3d Forums
+https://forum.kudo3d.com/
