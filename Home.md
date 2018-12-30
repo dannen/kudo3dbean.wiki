@@ -27,6 +27,8 @@ https://youtu.be/teC-bGPcN5M
 Post-Processing prints
 https://youtu.be/Zo_79xaxf9M
 
+https://www.kudo3d.com/post-process-your-sla-prints-in-4-easy-steps/
+
 ## Advanced
 
 LCD replacement
