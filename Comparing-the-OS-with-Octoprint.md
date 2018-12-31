@@ -1,0 +1,53 @@
+## Comparing with the current Octoprint image
+
+I retrieved the current release of Octoprint from the octoprint website, unzipped the image file and mounted it.
+
+`fdisk -l 2018-04-18-octopi-stretch-lite-0.15.1.img`
+
+    Disk 2018-04-18-octopi-stretch-lite-0.15.1.img: 2 GiB, 2169504768 bytes, 4237314 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: dos
+    Disk identifier: 0xc7cb7e34
+
+    Device                                     Boot Start     End Sectors  Size Id Type
+    2018-04-18-octopi-stretch-lite-0.15.1.img1       8192   96453   88262 43.1M  c W95 FAT
+    2018-04-18-octopi-stretch-lite-0.15.1.img2      98304 4237313 4139010    2G 83 Linux
+
+`sudo mkdir -p /mnt/octo_1 /mnt/octo_2`
+
+`sudo mount -o ro,loop,offset=4194304 2018-04-18-octopi-stretch-lite-0.15.1.img /mnt/octo_1`
+
+`sudo mount -o ro,loop,offset=50331648 2018-04-18-octopi-stretch-lite-0.15.1.img /mnt/octo_2`
+
+From there I can compare the OS release and the Octopi release.
+
+`cat /mnt/kudo_1/debian_version`
+
+    7.11
+
+`cat /mnt/kudo_1/octopi_version`
+
+    0.12.0
+
+`cat /mnt/octo_2/etc/debian_version`
+
+
+    9.4
+
+`cat /mnt/octo_2/etc/octopi_version`
+
+    0.15.1
+
+Looks like the Kudo octopi release is 3 years old.
+
+https://github.com/guysoft/OctoPi/releases/tag/0.12.0
+
+The debian version (7.11) is from 2016.
+
+https://www.debian.org/News/2016/2016060402
+
+So its possible we could update the OS and the Octopi release.
+
+In a prior edit I surmised that Kudo didn't know how to deal with the onboard wifi.  After examining the extensive .bash_history file in /home/pi, I am certain they knew how to use the onboard wifi nic.  I can only assume they chose not to use it because it was inside of the steel case and thus had a severe reduction in transmission power.
