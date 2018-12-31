@@ -10,3 +10,5 @@
 
 ### ATMega Assembly Code
 <https://www.youtube.com/watch?v=RKeFbvwcqC0>
+
+<http://www.avr-asm-tutorial.net/avr_en/>
