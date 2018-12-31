@@ -51,3 +51,23 @@ $3 (5 Pcs)
 $2 (1 Pcs)
 <https://www.sparkfun.com/products/116>
 
+
+---
+
+
+HDMI to DSI board
+Toshiba TC358870
+<https://toshiba.semicon-storage.com/info/docget.jsp?did=28743&prodName=TC358870XBG>
+
+<https://toshiba.semicon-storage.com/us/product/assp/interface-bridge/detail.TC358870XBG.html>
+
+Chinese Variant
+<https://www.alibaba.com/product-detail/1-39-inch-OLED-400x400-dual_60703233869.html?spm=a2700.7724838.2017115.49.7fab5aaa0O7YGR>
+
+<https://www.alibaba.com/product-detail/3840-2160-4K-HDMI-to-DSI_60706236703.html?spm=a2700.7724838.2017115.252.7fab5aaa0O7YGR>
+
+LCD Sharp LS055R1SX04
+<http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html>
+
+Similar UV LEDs
+<https://www.aliexpress.com/item/3W-3535-10W-5050-SemiLEDs-Led-UV-Purple-365nm-405nm-420nm-Lamp-Light-Diode-LED-phosphor/32950794604.html>
