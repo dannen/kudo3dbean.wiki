@@ -156,3 +156,7 @@
 
 ### Monocure3d
 <https://www.monocure3d.com.au/3d-printing-resin-products-s/103.htm>
+
+## Incomplete Parts List
+
+<https://github.com/dannen/kudo3dbean/wiki/incomplete-parts-list>
