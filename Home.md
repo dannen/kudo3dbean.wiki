@@ -88,6 +88,9 @@
 ### Pololu Stepper Motor Driver
 <https://www.pololu.com/category/120/stepper-motor-drivers>
 
+Probably running an A4988
+<https://www.pololu.com/product/1182>
+
 <https://reprap.org/wiki/Pololu_stepper_driver_board>
 
 ### HDMI to DSI board
