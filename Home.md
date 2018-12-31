@@ -88,11 +88,13 @@
 ### Pololu Stepper Motor Driver
 <https://www.pololu.com/category/120/stepper-motor-drivers>
 
+<https://reprap.org/wiki/Pololu_stepper_driver_board>
+
 ### Probably running an A4988
 <https://www.pololu.com/product/1182>
+
 <https://www.pololu.com/product/2980>
 
-<https://reprap.org/wiki/Pololu_stepper_driver_board>
 
 ### HDMI to DSI board
 ### Toshiba TC358870
