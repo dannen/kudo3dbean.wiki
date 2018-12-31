@@ -198,10 +198,11 @@ https://www.debian.org/News/2016/2016060402
 
 So its possible we could update the OS and the Octopi release.
 
-As a side note, I am assuming that either
+As a side note, I am assuming that one or more of the following is true:
 
-a) Kudo didn't use the onboard wifi nic for the Raspberry Pi so the device could pass FCC licensing
-b) Kudo didn't know how to enable the device
+1. Kudo didn't use the onboard wifi nic for the Raspberry Pi so the device could pass FCC licensing
+2. Kudo didn't know how to enable the device
+3. Kudo couldn't get the wifi card to work because its wrapped in a steel box
 
 
 
