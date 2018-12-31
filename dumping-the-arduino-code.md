@@ -7,3 +7,6 @@
 <https://www.youtube.com/watch?v=PEhqzvO3egk>
 
 <https://www.youtube.com/watch?v=HHF45zhe_9U>
+
+### ATMega Assembly Code
+<https://www.youtube.com/watch?v=RKeFbvwcqC0>
