@@ -14,8 +14,8 @@ I chose that netblock because running wireshark on the NIC captured data from th
 `sudo apt install isc-dhcp-server`
 
 `cat > /etc/default/isc-dhcp-server`
-    INTERFACES="eno1"
-    ^d
+    INTERFACES="eno1"<br>
+    ^d<br>
 
 `cat > /etc/dhcp/dhcpd.conf `
     ddns-update-style none;
