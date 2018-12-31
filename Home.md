@@ -71,15 +71,18 @@
 
 ### Pololu Stepper Motor Driver
 <https://www.pololu.com/category/120/stepper-motor-drivers>
+
 <https://reprap.org/wiki/Pololu_stepper_driver_board>
 
 ### HDMI to DSI board
 ### Toshiba TC358870
 <https://toshiba.semicon-storage.com/info/docget.jsp?did=28743&prodName=TC358870XBG>
+
 <https://toshiba.semicon-storage.com/us/product/assp/interface-bridge/detail.TC358870XBG.html>
 
 ### Chinese Variant
 <https://www.alibaba.com/product-detail/1-39-inch-OLED-400x400-dual_60703233869.html?spm=a2700.7724838.2017115.49.7fab5aaa0O7YGR>
+
 <https://www.alibaba.com/product-detail/3840-2160-4K-HDMI-to-DSI_60706236703.html?spm=a2700.7724838.2017115.252.7fab5aaa0O7YGR>
 
 ### Arduino Mega 2560
@@ -101,10 +104,12 @@
 
 ### Kickstarter
 <https://www.kickstarter.com/projects/kudo3d/bean-3d-printer-the-ultimate-consumer-sla-3d-print>
+
 <https://www.kickstarter.com/projects/kudo3d/bean-3d-printer-the-ultimate-consumer-sla-3d-print/updates>
 
 ### Indiegogo
 <https://www.indiegogo.com/projects/bean-the-ultimate-consumer-sla-3d-printer>
+
 <https://www.indiegogo.com/projects/bean-the-ultimate-consumer-sla-3d-printer#/updates/all>
 
 ### Facebook Group
