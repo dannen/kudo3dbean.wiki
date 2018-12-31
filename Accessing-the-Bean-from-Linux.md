@@ -14,10 +14,12 @@ I chose that netblock because running wireshark on the NIC captured data from th
 `sudo apt install isc-dhcp-server`
 
 `cat > /etc/default/isc-dhcp-server`
-    INTERFACES="eno1"<br>
-    ^d<br>
+
+    INTERFACES="eno1"
+    ^d
 
 `cat > /etc/dhcp/dhcpd.conf `
+
     ddns-update-style none;
     option domain-name "fnord.org";
     option domain-name-servers ns1.fnord.org, ns2.fnord.org;
