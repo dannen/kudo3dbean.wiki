@@ -52,7 +52,7 @@
 ## Advanced
 
 ### LCD replacement
-<https://youtu.be/9zQuEsLt9v0
+<https://youtu.be/9zQuEsLt9v0>
 
 ### LCD replacement fixed with silicone
 <https://youtu.be/UQuk-3_hiUs>
