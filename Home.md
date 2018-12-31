@@ -6,6 +6,8 @@
 ### Getting it running under Linux and cloning the SD card OS
 <https://github.com/dannen/kudo3dbean/wiki/OS-notes>
 
+### Cloning the OS card
+<https://github.com/dannen/kudo3dbean/wiki/OS-imaging>
 
 
 ## Links
