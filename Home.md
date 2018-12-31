@@ -6,7 +6,9 @@
 ### Getting it running under Linux and cloning the SD card OS
 <https://github.com/dannen/kudo3dbean/wiki/OS-notes>
 
-## Links:
+
+
+## Links
 
 ### James Kao's videos on his Kudo3d Bean
 
