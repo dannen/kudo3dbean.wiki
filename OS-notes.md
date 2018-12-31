@@ -198,14 +198,7 @@ https://www.debian.org/News/2016/2016060402
 
 So its possible we could update the OS and the Octopi release.
 
-As a side note, I am assuming that one or more of the following is true:
-
-1. Kudo didn't use the onboard wifi nic for the Raspberry Pi so the device could pass FCC licensing
-2. Kudo didn't know how to enable the device
-3. Kudo couldn't get the wifi card to work because its wrapped in a steel box
-
-
-
+In a prior edit I surmised that Kudo didn't know how to deal with the onboard wifi.  After examining the extensive .bash_history file in /home/pi, I am certain they knew how to use the onboard wifi nic.  I can only assume they chose not to use it because it was inside of the steel case and thus had a severe reduction in transmission power.
 
 
 ## Accessing the Bean locally from linux
