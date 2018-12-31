@@ -66,7 +66,7 @@
 ### Linear Guide Calibration
 <https://youtu.be/NncNbRYhm2I>
 
-## Known internal hardware for the Bean
+## Known Internal Hardware for the Bean
 
 ### RAMPS 1.4 board
 <https://reprap.org/wiki/RAMPS_1.4>
