@@ -171,14 +171,22 @@ I retrieved the current release of Octoprint from the octoprint website, unzippe
 
 From there I can compare the OS release and the Octopi release.
 
-    `cat /mnt/kudo_1/debian_version`
-        7.11
-    `cat /mnt/kudo_1/octopi_version`
-        0.12.0
-    `cat /mnt/octo_2/etc/debian_version`
-        9.4
-    `cat /mnt/octo_2/etc/octopi_version`
-        0.15.1
+`cat /mnt/kudo_1/debian_version`
+
+    7.11<br>
+
+`cat /mnt/kudo_1/octopi_version`
+
+    0.12.0<br>
+
+`cat /mnt/octo_2/etc/debian_version`
+
+
+    9.4<br>
+
+`cat /mnt/octo_2/etc/octopi_version`
+
+    0.15.1<br>
 
 Looks like the Kudo octopi release is 3 years old.
 
