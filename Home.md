@@ -9,6 +9,8 @@
 ### Cloning the OS card
 <https://github.com/dannen/kudo3dbean/wiki/OS-imaging>
 
+### Comparing the OS with Octoprint
+<https://github.com/dannen/kudo3dbean/wiki/Comparing-the-OS-with-Octoprint>
 
 ## Links
 
