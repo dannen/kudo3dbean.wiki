@@ -116,6 +116,9 @@ https://www.kudo3d.com/bean-3d-printer/
 Kudo3d Forums
 https://forum.kudo3d.com/
 
+Kudo3d Downloads
+http://www.kudo3d.com/downloads/
+
 NanoDLP Helper Spreadsheet for DLP 3D printing
 https://ameralabs.com/blog/nanodlp-helper
 
