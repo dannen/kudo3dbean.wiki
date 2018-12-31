@@ -18,6 +18,10 @@
 
 <https://www.chitubox.com/>
 
+<https://octoprint.org/>
+
+<https://www.wanhaouniversity.com/>
+
 <https://www.nanodlp.com/>
 
 ### Nikos Natsios Nanodlp OS swap post:
@@ -25,9 +29,6 @@
 
 <https://drive.google.com/file/d/1e2FCYhbNnFaOmhq1BkwGvD9YgRqYNPCK/view?usp=drivesdk>
 
-<https://octoprint.org/>
-
-<https://www.wanhaouniversity.com/>
 
 ## Kudo3d Bean instructional videos
 
