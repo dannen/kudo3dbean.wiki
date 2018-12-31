@@ -26,13 +26,13 @@ $46
 
 ### Raspberry Pi 3 B+ (Upgraded part)
 
-$39 (1 GB RAM)
+$39
 <https://www.amazon.com/gp/product/B07BDR5PDW/>
 
-$29 (512 MB ram)
-<https://www.adafruit.com/product/1914>
+$35
+<https://www.adafruit.com/product/3775>
 
-$40 (1 GB ram)
+$40
 <https://www.sparkfun.com/products/14643>
 
 $6
