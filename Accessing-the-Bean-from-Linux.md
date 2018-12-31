@@ -40,7 +40,9 @@ _(My domain is fnord.org, you can use anything you'd like in the above configura
 I then startup the dhcp service and watch the system logs.
 
 `sudo ifconfig eno1 inet 192.168.31.1 netmask 255.255.255.0 up`
+
 `sudo systemctl start isc-dhcp-server.service`
+
 `tail -f /var/log/syslog`
 
 
