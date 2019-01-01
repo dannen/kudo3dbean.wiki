@@ -160,3 +160,8 @@
 ## Incomplete Parts List
 
 <https://github.com/dannen/kudo3dbean/wiki/incomplete-parts-list>
+
+## Thingiverse models
+
+### Gambino37's Vat Cover for the Bean
+<https://www.thingiverse.com/thing:3326261>
