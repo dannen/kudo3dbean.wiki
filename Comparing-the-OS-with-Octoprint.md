@@ -106,3 +106,44 @@ https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
     ##bt
     blacklist btbcm
     blacklist hci_uart
+
+They've updated the /boot/config.txt
+
+config.txt 
+hdmi_force_hotplug=1
+
+hdmi_ignore_edid=0xa5000080
+
+disable_overscan=1
+#framebuffer_depth=24
+#gpu_mem=192
+#framebuffer_ignore_alpha=1
+#start_x=1
+
+#hdmi_cvt=1440 2560 49
+hdmi_group=2
+hdmi_mode=87
+hdmi_pixel_freq_limit=400000000
+#hvs_priority=0x32ff
+max_framebuffer_width=2560
+max_framebuffer_height=2560
+framebuffer_width=1440
+framebuffer_height=2560
+config_hdmi_boost=4
+hdmi_timings=1440 0 60 10 35 2560 0 4 1 3 0 0 0 50 0 198378000 0
+
+#hdmi_cvt 2560 1440 50
+
+
+#uncomment to overclock the arm. 700 MHz is the default.
+arm_freq=1000
+
+# enable raspicam
+dtoverlay=sdhost
+start_x=0
+gpu_mem=256
+core_freq=500
+sdram_freq=500
+over_voltage=2
+avoid_warnings=1
+max_usb_current=1
