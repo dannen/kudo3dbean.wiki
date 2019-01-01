@@ -85,3 +85,16 @@ This image appears to be the correct one.  I did a long listing of the first par
 Unfortunately they seem to have started with an older Octoprint release and built on top of it.  Several times by the looks of it.  There are thousands of differences between the files on the Octoprint vs. Kudo images.
 
 I'm going to focus on the /home/pi/.bash_history file on the kudo image and see if I can sort out what they did.
+
+
+They've blacklisted some broadcom wifi kernel modules for some reason.
+
+https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
+
+$ cat etc/modprobe.d/raspi-blacklist.conf
+#wifi
+blacklist brcmfmac
+blacklist brcmutil
+#bt
+blacklist btbcm
+blacklist hci_uart
