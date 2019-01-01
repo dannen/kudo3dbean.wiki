@@ -93,8 +93,8 @@ https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
 
 $ cat etc/modprobe.d/raspi-blacklist.conf
 #wifi
-blacklist brcmfmac
-blacklist brcmutil
+blacklist brcmfmac     <--- broadcom wifi
+blacklist brcmutil     <--- broadcom brcm80211 wifi
 #bt
-blacklist btbcm
-blacklist hci_uart
+blacklist btbcm        <--- broadcom bluetooth
+blacklist hci_uart     <--- generic bluetooth
