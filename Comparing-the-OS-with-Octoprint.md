@@ -107,43 +107,113 @@ https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
     blacklist btbcm
     blacklist hci_uart
 
-They've updated the /boot/config.txt
+They've updated the /boot/config.txt.  Looks like they've changed the HDMI parameters, overclocked the cpu, and some other tweaks.
 
-config.txt 
-hdmi_force_hotplug=1
+    hdmi_force_hotplug=1
 
-hdmi_ignore_edid=0xa5000080
+    hdmi_ignore_edid=0xa5000080
 
-disable_overscan=1
-#framebuffer_depth=24
-#gpu_mem=192
-#framebuffer_ignore_alpha=1
-#start_x=1
+    disable_overscan=1
+    #framebuffer_depth=24
+    #gpu_mem=192
+    #framebuffer_ignore_alpha=1
+    #start_x=1
 
-#hdmi_cvt=1440 2560 49
-hdmi_group=2
-hdmi_mode=87
-hdmi_pixel_freq_limit=400000000
-#hvs_priority=0x32ff
-max_framebuffer_width=2560
-max_framebuffer_height=2560
-framebuffer_width=1440
-framebuffer_height=2560
-config_hdmi_boost=4
-hdmi_timings=1440 0 60 10 35 2560 0 4 1 3 0 0 0 50 0 198378000 0
+    #hdmi_cvt=1440 2560 49
+    hdmi_group=2
+    hdmi_mode=87
+    hdmi_pixel_freq_limit=400000000
+    #hvs_priority=0x32ff
+    max_framebuffer_width=2560
+    max_framebuffer_height=2560
+    framebuffer_width=1440
+    framebuffer_height=2560
+    config_hdmi_boost=4
+    hdmi_timings=1440 0 60 10 35 2560 0 4 1 3 0 0 0 50 0 198378000 0
 
-#hdmi_cvt 2560 1440 50
+    #hdmi_cvt 2560 1440 50
 
 
-#uncomment to overclock the arm. 700 MHz is the default.
-arm_freq=1000
+    #uncomment to overclock the arm. 700 MHz is the default.
+    arm_freq=1000
 
-# enable raspicam
-dtoverlay=sdhost
-start_x=0
-gpu_mem=256
-core_freq=500
-sdram_freq=500
-over_voltage=2
-avoid_warnings=1
-max_usb_current=1
+    # enable raspicam
+    dtoverlay=sdhost
+    start_x=0
+    gpu_mem=256
+    core_freq=500
+    sdram_freq=500
+    over_voltage=2
+    avoid_warnings=1
+    max_usb_current=1
+
+Maxchen?   maxchen <maxchen@ms2.hinet.net> 2015
+hinet: Chunghwa Telecom Data Communication Branch Address: 24 hours free service call, No. 21, Section 1, Xinyi Road, Taipei City, China Tel: 0800-080-412
+
+Max has edited these files which I think are the kudo printer utils in python.
+
+    /home/pi/OctoPrint/src/octoprint/printer
+    -rwxrwxrwx 1 root root  2106 Sep 11 07:44 estimation.py
+    -rwxrwxrwx 1 root root   173 Sep 11 07:44 ftptest.py
+    -rwxrwxrwx 1 root root 14974 Sep 11 07:44 __init__.py
+    -rwxrwxrwx 1 root root 11444 Sep 11 07:44 profile.py
+    -rwxrwxrwx 1 root root 70019 Sep 11 07:44 standard.py     <----maxchen
+    -rwxrwxrwx 1 root root   127 Sep 11 07:44 test.py
+
+/etc/rc.local has been edited
+
+    #!/bin/sh -e
+    #
+    # rc.local
+    #
+    # This script is executed at the end of each multiuser runlevel.
+    # Make sure that the script will "" on success or any other
+    # value on error.
+    #
+    # In order to enable or disable this script just change the execution
+    # bits.
+    #
+    # By default this script does nothing.
+
+    # Print the IP address
+    #sudo wifi autoconnect
+    #sudo wifi autoconnect
+    _IP=$(hostname -I) || true
+    if [ "$_IP" ]; then
+      printf "My IP address is %s\n" "$_IP"
+    fi
+
+
+    /home/pi/scripts/genCert
+    #sudo -u pi /home/pi/scripts/webcamDaemon &
+
+    /usr/local/sbin/haproxy -f /etc/haproxy/haproxy.cfg
+    cd /home/pi
+    sudo -u root /home/pi/OctoPrint/run --iknowwhatimdoing &
+    #su -s /bin/bash -c startx pi&
+    exit 0
+
+user pi added to several groups
+
+    $ grep pi etc/group
+    adm:x:4:pi
+    tty:x:5:pi
+    dialout:x:20:pi
+    cdrom:x:24:pi
+    sudo:x:27:pi
+    audio:x:29:pi
+    video:x:44:pi
+    plugdev:x:46:pi
+    games:x:60:pi
+    users:x:100:pi
+    pi:x:1000:
+    netdev:x:105:pi
+    input:x:999:pi
+    spi:x:1002:pi
+    gpio:x:1003:pi
+    console:x:113:pi
+
+Also modified these files:
+
+    /home/pi/OctoPrint/src/octoprint/static/js/app/viewmodels/printerset.js
+    /home/pi/OctoPrint/src/octoprint/static/js/app/viewmodels/control.js
