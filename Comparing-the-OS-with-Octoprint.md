@@ -64,3 +64,19 @@ http://ftp.jaist.ac.jp/pub/raspberrypi/raspbian/images/
 
 
 I'm downloading that release and will compare the two images.
+
+That wasn't the image.  Taking a guess, I looked up when 0.13.0 was released and chose the image just prior to that release:
+
+2016-03-18-raspbian-jessie.img
+
+This image appears to be the correct one.  I did a long listing of the first partition filesystem and the dates and filesizes are identical.  I'm going to assume this was the release they built the Bean on.
+
+    $ cd /mnt/octo_1
+    $ strings kernel.img |grep inux
+    Uncompressing Linux...
+    DTOKLinux version 4.1.19+ (dc4@dc4-XPS13-9333) (gcc version 4.9.3 (crosstool-NG crosstool-ng-1.22.0-88-g8460611) ) #858 Tue Mar 15 15:52:03 GMT 2016
+
+    $ cd /mnt/kudo_1/
+    $ strings kernel.img |grep inux
+    Uncompressing Linux...
+    DTOKLinux version 4.1.19+ (dc4@dc4-XPS13-9333) (gcc version 4.9.3 (crosstool-NG crosstool-ng-1.22.0-88-g8460611) ) #858 Tue Mar 15 15:52:03 GMT 2016
