@@ -51,3 +51,16 @@ https://www.debian.org/News/2016/2016060402
 So its possible we could update the OS and the Octopi release.
 
 In a prior edit I surmised that Kudo didn't know how to deal with the onboard wifi.  After examining the extensive .bash_history file in /home/pi, I am certain they knew how to use the onboard wifi nic.  I can only assume they chose not to use it because it was inside of the steel case and thus had a severe reduction in transmission power.
+
+I found a link to the name of the 0.12.0 version of Octoprint here:
+
+2015-05-05-octopi-wheezy-0.12.0-2015-06-29.zip
+
+https://plus.google.com/+GuySheffer/posts/eckRcDdczL2
+
+Using that, I found this archive of Octoprint releases:
+
+http://ftp.jaist.ac.jp/pub/raspberrypi/raspbian/images/
+
+
+I'm downloading that release and will compare the two images.
