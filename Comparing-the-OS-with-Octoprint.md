@@ -87,14 +87,22 @@ Unfortunately they seem to have started with an older Octoprint release and buil
 I'm going to focus on the /home/pi/.bash_history file on the kudo image and see if I can sort out what they did.
 
 
-They've blacklisted some broadcom wifi kernel modules for some reason.
+They've blacklisted some broadcom wifi and bluetooth kernel modules for some reason.
 
 https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
 
-$ cat etc/modprobe.d/raspi-blacklist.conf
-#wifi
-blacklist brcmfmac     <--- broadcom wifi
-blacklist brcmutil     <--- broadcom brcm80211 wifi
-#bt
-blacklist btbcm        <--- broadcom bluetooth
-blacklist hci_uart     <--- generic bluetooth
+    $ cat etc/modprobe.d/raspi-blacklist.conf
+    #wifi
+    blacklist brcmfmac     <--- broadcom wifi
+    blacklist brcmutil     <--- broadcom brcm80211 wifi
+    #bt
+    blacklist btbcm        <--- broadcom bluetooth
+    blacklist hci_uart     <--- generic bluetooth
+
+    $ cat etc/modprobe.d/disable_rpi3_wifi_bt.conf
+    ##wifi
+    blacklist brcmfmac
+    blacklist brcmutil
+    ##bt
+    blacklist btbcm
+    blacklist hci_uart
