@@ -80,3 +80,8 @@ This image appears to be the correct one.  I did a long listing of the first par
     $ strings kernel.img |grep inux
     Uncompressing Linux...
     DTOKLinux version 4.1.19+ (dc4@dc4-XPS13-9333) (gcc version 4.9.3 (crosstool-NG crosstool-ng-1.22.0-88-g8460611) ) #858 Tue Mar 15 15:52:03 GMT 2016
+
+
+Unfortunately they seem to have started with an older Octoprint release and built on top of it.  Several times by the looks of it.  There are thousands of differences between the files on the Octoprint vs. Kudo images.
+
+I'm going to focus on the /home/pi/.bash_history file on the kudo image and see if I can sort out what they did.
