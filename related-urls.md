@@ -39,3 +39,8 @@ There is a screw on top of the a4988. You can adjust it to increase the current.
 <https://forum.kudo3d.com/t/bean-resin-container-broke/1084/8>
 
 <https://forum.kudo3d.com/t/bean-setup-parts-design/1195>
+
+<https://forum.kudo3d.com/t/beans-resolution/1105/2>
+
+Note that SLAcer.js displays the dot pitch to only 2 decimal places, rounded. The real dot pitch is 120.96 / 2560 = .04725, or 47.25 microns.
+
