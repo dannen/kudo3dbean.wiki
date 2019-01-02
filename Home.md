@@ -59,6 +59,8 @@
 
 <https://www.youtube.com/watch?v=7kHcsTG9QsM>
 
+<https://www.youtube.com/watch?v=s7VrpiIfg4U>
+
 <https://www.matterhackers.com/articles/how-to-print-clean-and-post-process-sla-3d-prints>
 
 <https://www.kudo3d.com/post-process-your-sla-prints-in-4-easy-steps/>
