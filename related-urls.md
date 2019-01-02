@@ -33,6 +33,9 @@ Someone's SD card image
 <https://drive.google.com/open?id=1dS2DkVGlHA9xqL9CaeGpc3h1F6701CHO>
 
 There is a screw on top of the a4988. You can adjust it to increase the current.
+The most important I’ve found is that the current on the motor driver is set to less than 1 amp (probably the 700-800mA range would be good). Measuring and setting the current is described at:
+
+<https://www.youtube.com/watch?v=89BHS9hfSUk>
 
 <https://www.myminifactory.com/object/3d-print-swirl-48774>
 
