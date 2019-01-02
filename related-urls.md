@@ -13,6 +13,9 @@ Resin profile:
 
 <https://pastebin.com/V1ipCwnK>
 
+<https://drive.google.com/file/d/1e2FCYhbNnFaOmhq1BkwGvD9YgRqYNPCK/view?fbclid=IwAR14KSh7Qixj8Mol48gg4lgRdR65AsSpUX4GIIy-NUiYaM5PHq0zjeTQ_3w>
+
+
 LS055R1SX04 screen
 
 <https://www.aliexpress.com/item/High-Resolution-5-5-inch-2k-2560-1440-1440P-IPS-TFT-LCD-panel-screen-LS055R1SX04-for/32908361964.html?spm=a2g0s.12269583.0.0.75112412WjqS8Z&fbclid=IwAR3w1lBQdTfKCe7lsRo3V0F933dmpw29VPWqMIcxBkv62YU64mI4uG2P3RQ>
