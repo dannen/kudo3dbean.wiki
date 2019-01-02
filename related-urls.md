@@ -31,3 +31,6 @@ LS055R1SX04 screen
 Someone's SD card image
 
 <https://drive.google.com/open?id=1dS2DkVGlHA9xqL9CaeGpc3h1F6701CHO>
+
+There is a screw on top of the a4988. You can adjust it to increase the current.
+
