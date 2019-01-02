@@ -30,6 +30,8 @@
 
 <https://www.b9c.com/products/software>
 
+<https://www.formware.co/slicer>
+
 <https://www.nanodlp.com/>
 
 ### Nikos Natsios Nanodlp OS swap post:
