@@ -20,3 +20,7 @@ LS055R1SX04 screen
 <https://www.aliexpress.com/item/High-Resolution-5-5-inch-2k-2560-1440-1440P-IPS-TFT-LCD-panel-screen-LS055R1SX04-for/32908361964.html>
 
 <https://www.kudo3d.com/shop/bean-lcd-panel/?fbclid=IwAR15ae9dPzOh95tHmeAtbNrRd2fZi3PbJDhjlG3Q5adRYSAgIjfTuE0iO9Q>
+
+<https://www.dropbox.com/s/3fmc8rmhjo30e51/Kudo3D_Firmware_Update_Manual_v1.0.pdf?dl=0>
+
+<https://www.dropbox.com/s/ip16h077z7pdajg/Bean_mega2560_firmware_20181015.zip?dl=0>
