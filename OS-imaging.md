@@ -145,3 +145,11 @@ You should now be able to change into the mount points and examine the filesyste
     drwxr-xr-x  11 root root  4096 Feb 16  2015 var
 
 In the /mnt/kudo_1 or first partition of the image, there is a "octopi.txt" file.  This is what clued me into the premise that they're using a custom version of octoprint.  I'm not certain which release they're running but judging from the dates of the files, its at least a year out of date.
+
+---
+
+[Frankincell] (https://github.com/frankincell) has provided a link to his SD card image for reference.
+
+<https://drive.google.com/open?id=1dS2DkVGlHA9xqL9CaeGpc3h1F6701CHO>
+
+bcb36629ed466d112881b5c6608155b1  Kudo3D-Bean-original-sdcard.zip
