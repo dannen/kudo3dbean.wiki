@@ -4,7 +4,11 @@
 
 
 nnatsios nanodlp
+
 Machine settings:
+
 <https://pastebin.com/vC4k0gic>
+
 Resin profile: 
+
 <https://pastebin.com/V1ipCwnK>
