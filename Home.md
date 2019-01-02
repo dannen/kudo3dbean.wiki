@@ -67,6 +67,9 @@
 
 ## Advanced
 
+### Disassembly
+<https://www.youtube.com/watch?v=EkIqqq0S8X8>
+
 ### LCD replacement
 <https://youtu.be/9zQuEsLt9v0>
 
