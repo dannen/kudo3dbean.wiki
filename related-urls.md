@@ -27,3 +27,7 @@ LS055R1SX04 screen
 <https://www.dropbox.com/s/3fmc8rmhjo30e51/Kudo3D_Firmware_Update_Manual_v1.0.pdf?dl=0>
 
 <https://www.dropbox.com/s/ip16h077z7pdajg/Bean_mega2560_firmware_20181015.zip?dl=0>
+
+Someone's SD card image
+
+<https://drive.google.com/open?id=1dS2DkVGlHA9xqL9CaeGpc3h1F6701CHO>
