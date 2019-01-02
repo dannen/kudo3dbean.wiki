@@ -47,3 +47,6 @@ The most important I’ve found is that the current on the motor driver is set t
 
 Note that SLAcer.js displays the dot pitch to only 2 decimal places, rounded. The real dot pitch is 120.96 / 2560 = .04725, or 47.25 microns.
 
+<https://github.com/foosel/netconnectd>
+
+<https://github.com/jenssegers/RTL8188-hostapd>
