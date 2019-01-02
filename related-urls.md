@@ -37,3 +37,5 @@ There is a screw on top of the a4988. You can adjust it to increase the current.
 <https://www.myminifactory.com/object/3d-print-swirl-48774>
 
 <https://forum.kudo3d.com/t/bean-resin-container-broke/1084/8>
+
+<https://forum.kudo3d.com/t/bean-setup-parts-design/1195>
