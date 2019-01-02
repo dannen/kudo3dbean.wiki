@@ -217,3 +217,7 @@ Also modified these files:
 
     /home/pi/OctoPrint/src/octoprint/static/js/app/viewmodels/printerset.js
     /home/pi/OctoPrint/src/octoprint/static/js/app/viewmodels/control.js
+
+Interestingly, the disk image from Frankincell is nearly identical but has some differences.  I noticed that my /var/log/wtmp and his /var/log/wtmp.1 are identical but my wtmp.1 is much longer and contains a variety of logins that his does not.  I suspect that his Bean rotated the wtmp file and discarded the data which mine retained.
+
+Other differences are in the various log files and some files in /home/pi have a different timestamp.  Nothing of too much worth.

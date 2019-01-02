@@ -9,7 +9,7 @@ Machine settings:
 
 <https://pastebin.com/vC4k0gic>
 
-Resin profile: 
+Resin profile:
 
 <https://pastebin.com/V1ipCwnK>
 
@@ -50,3 +50,22 @@ Note that SLAcer.js displays the dot pitch to only 2 decimal places, rounded. Th
 <https://github.com/foosel/netconnectd>
 
 <https://github.com/jenssegers/RTL8188-hostapd>
+
+Bean update ip target?  122.116.174.99 (not pingable, owned by hinet.net)
+
+<https://forum.kudo3d.com/t/bean-autoupdate/1098/7>
+
+Found it in the standard.py script
+
+    def autoupdate(self):
+      """
+      Sends one or more gcode commands to the printer.
+      """
+      HOST = '122.116.174.99'
+      DIRN = 'pub/mozilla.org/webtools'
+      FILE = 'srclcd.zip'
+      USER = '#######' (obfuscated intentionally)
+      PASS = '#######' (obfuscated intentionally)
+      myMAC = open('/sys/class/net/eth0/address').read()
+      myMAC = myMAC.replace(":", "")
+      self.sendlogcommand("AutoUpdate Begining ID:%s" % myMAC)
