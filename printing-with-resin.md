@@ -13,3 +13,9 @@
 <https://www.matterhackers.com/articles/how-to-print-clean-and-post-process-sla-3d-prints/>
 
 <https://www.kudo3d.com/post-process-your-sla-prints-in-4-easy-steps/>
+
+### James Kao's videos on his Kudo3d Bean
+
+<https://youtu.be/fclI11Q5GzM>
+
+<https://youtu.be/eRfD0SMpf2c>
