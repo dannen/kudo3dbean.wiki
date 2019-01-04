@@ -80,6 +80,9 @@
 ### LCD replacement fixed with silicone
 <https://youtu.be/UQuk-3_hiUs>
 
+### A non-Kudo3d LCD replacement video which has some great information
+<https://www.youtube.com/watch?v=zdHR6w-UEnI>
+
 ### Teflon Film replacement
 <https://youtu.be/gIAVl5Udqqk>
 
