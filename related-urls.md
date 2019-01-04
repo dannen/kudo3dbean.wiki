@@ -69,3 +69,6 @@ Found it in the standard.py script
       myMAC = open('/sys/class/net/eth0/address').read()
       myMAC = myMAC.replace(":", "")
       self.sendlogcommand("AutoUpdate Begining ID:%s" % myMAC)
+
+### Disassembly video
+<https://www.youtube.com/watch?v=NakSrelJMDo>
