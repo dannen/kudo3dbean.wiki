@@ -83,3 +83,9 @@ Found it in the standard.py script
 <https://reprap.org/wiki/Marlin/>
 
 <https://github.com/MarlinFirmware/Marlin/>
+
+## why is this in the bean firmware bundle?
+
+<http://thingm.com/products/blinkm/>
+<https://blink1.thingm.com/>
+<https://github.com/todbot/blink1/>
