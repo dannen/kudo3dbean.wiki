@@ -72,3 +72,12 @@ Found it in the standard.py script
 
 ### Disassembly video
 <https://www.youtube.com/watch?v=NakSrelJMDo>
+
+## Marlin Arduino Mega 2560
+
+### installing marlin firmware on ramps 1.4
+<https://www.my-home-fab.de/en/documentations/reprap-firmware/installing-marlin-firmware-on-ramps-1.4/>
+
+<https://solidutopia.com/marlin-firmware-user-guide-basic/>
+
+<https://reprap.org/wiki/Marlin/>
