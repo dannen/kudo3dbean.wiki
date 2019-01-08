@@ -89,3 +89,7 @@ Found it in the standard.py script
 <http://thingm.com/products/blinkm/>
 <https://blink1.thingm.com/>
 <https://github.com/todbot/blink1/>
+
+
+### ultrasonic dental scaler as a cutting tool for prints
+<https://hackaday.com/2019/01/07/making-an-ultrasonic-cutter-for-post-processing-tiny-3d-prints/>
