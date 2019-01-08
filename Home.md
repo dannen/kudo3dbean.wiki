@@ -41,6 +41,8 @@
 
 <https://drive.google.com/file/d/1e2FCYhbNnFaOmhq1BkwGvD9YgRqYNPCK/view?usp=drivesdk>
 
+### Using NanoDLP with Kudo3dBean by Oliv Coliv
+<https://drive.google.com/open?id=1FLML3OXMy54TMV-gTaXQrq_6s3zyQAf->
 
 ## Kudo3d Bean instructional videos
 
