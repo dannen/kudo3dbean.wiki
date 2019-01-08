@@ -106,3 +106,13 @@ I did a quick power test with my kill-a-watt and at 120V the wattage was as foll
 11W idle thereafter.
 I used the test.zip to make the LEDs illuminate.
 ```
+
+### glue parts
+```
+use a uv flashlight and some resin between parts to glue them together
+```
+
+### taavi vesk comments
+```
+Taavi Vesk After about 30 prints, the tempered glass upon the screen began collecting warm air from long prints, causing holes in prints. I tried removing the bubbles, but the glass will not stick normally, so i had to order some new. So don't start blaming broken screen with dark spots until you are sure that the screen is actually gone bad. Don't forget to clean VAT if you think your print has a piece missing. Oh an check if your power jack is tight, mine wasn't, so when I tried to tighten, bad soldering and loose wires happened.
+```
