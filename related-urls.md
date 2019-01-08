@@ -93,3 +93,16 @@ Found it in the standard.py script
 
 ### ultrasonic dental scaler as a cutting tool for prints
 <https://hackaday.com/2019/01/07/making-an-ultrasonic-cutter-for-post-processing-tiny-3d-prints/>
+
+### power tests
+```
+I looks like the LEDs are about 80cm from the screen.
+
+I did a quick power test with my kill-a-watt and at 120V the wattage was as follows.
+
+5W initial idle state.
+8W moving z-axis up 100mm.
+40-44W during lamp exposure.
+11W idle thereafter.
+I used the test.zip to make the LEDs illuminate.
+```
