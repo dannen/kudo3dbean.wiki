@@ -229,3 +229,8 @@ I removed the blacklisting configuration for the broadcom wifi/bluetooth chips a
 
 An lsmod does show the brcmfutil module loaded now so I suspect the proper drivers are being loaded.  Kudo must have removed the configuration in some additional way.   I'm downloading the current Raspbian lite to test it on the pi.
 
+Raspbian Stretch Lite (2018-11-13) works fine on the Bean.  Wifi works well, even with the case closed.
+I cannot figure out exactly what Kudo did to break the version of Raspbian on the Bean but I have a pure copy of the image to compare with.
+
+Following the steps on the following url had identical results with the Bean, i.e. no wlan0 device.
+<https://ask.fedoraproject.org/en/question/130550/after-upgrade-raspberry-pi-3-b-lost-wifi-device/>
