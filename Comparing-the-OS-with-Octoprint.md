@@ -234,3 +234,5 @@ I cannot figure out exactly what Kudo did to break the version of Raspbian on th
 
 Following the steps on the following url had identical results with the Bean, i.e. no wlan0 device.
 <https://ask.fedoraproject.org/en/question/130550/after-upgrade-raspberry-pi-3-b-lost-wifi-device/>
+
+I've disconnected the HDMI cable internally while testing all of this, just to keep the UV LEDs from being used.
