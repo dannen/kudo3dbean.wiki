@@ -221,3 +221,11 @@ Also modified these files:
 Interestingly, the disk image from Frankincell is nearly identical but has some differences.  I noticed that my /var/log/wtmp and his /var/log/wtmp.1 are identical but my wtmp.1 is much longer and contains a variety of logins that his does not.  I suspect that his Bean rotated the wtmp file and discarded the data which mine retained.
 
 Other differences are in the various log files and some files in /home/pi have a different timestamp.  Nothing of too much worth.
+
+
+2019-01-09
+
+I removed the blacklisting configuration for the broadcom wifi/bluetooth chips and rebooted the system.  The pi does not come up with a wlan0 interface afterwards.
+
+An lsmod does show the brcmfutil module loaded now so I suspect the proper drivers are being loaded.  Kudo must have removed the configuration in some additional way.   I'm downloading the current Raspbian lite to test it on the pi.
+
