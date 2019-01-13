@@ -46,6 +46,12 @@ D10) Both fans, assume 12V
 2A) Blue
 2B) Black
 
+Z+) Z Axis Detection Board (S|-|+)
+
+## Z Axis Detection Board
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/50.jpg">
+
 ## Z axis stepper motor
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/47.jpg">
