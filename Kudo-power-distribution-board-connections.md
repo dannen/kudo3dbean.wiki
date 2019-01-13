@@ -1,0 +1,55 @@
+### power distribution board
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
+
+A) 12V input and rear power button
+
+B) RC NUN 12V input
+
+C) Right side of RAMPS power input
+
+D) Front Panel green LED
+
+E) Port D9 on RAMPS board
+
+F) UV LEDs
+
+4 color) Power Conditioner?
+
+## Power conditioner block
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/28.jpg">
+
+Red) 12V +
+
+Black) 12V - (ground)
+
+Blue) 
+
+Green)
+
+## RAMPS 1.4 board
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/35.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
+
+D8)  Unused
+
+D9) Port E on Kudo Power Distribution Block
+
+D10) Both fans, assume 12V
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/27.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/25.jpg">
+Z controller
+
+1B) Red
+1A) Green
+2A) Blue
+2B) Black
+
+## Z axis stepper motor
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/47.jpg">
+
+### Inputs left to right
+
+Red, nothing, blue, green, nothing, black.
