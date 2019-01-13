@@ -24,7 +24,8 @@ I will drill some new holes for the build plate holder and use 4 of them.
 ### Frank Eilers initial thread with comment by Savaş şener
 
 ```
-Lines. But only on one side. Any Ideas why. Can‘t be the rail or lead screw. Screen? Software?🤔
+Lines. But only on one side. Any Ideas why.
+Can‘t be the rail or lead screw. Screen? Software?🤔
 ```
 
 ```
