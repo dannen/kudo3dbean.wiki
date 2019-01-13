@@ -6,7 +6,7 @@
 
 
 <table>
-<tr><td>4 color) Power Conditioner?</td></tr>
+<tr><td></td><td>4 color) Power Conditioner?</td><td></td></tr>
 <tr><td>
 A) 12V input and rear power button
 </td><td>
