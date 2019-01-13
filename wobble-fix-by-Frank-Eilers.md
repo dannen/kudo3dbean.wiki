@@ -21,5 +21,13 @@ I will drill some new holes for the build plate holder and use 4 of them.
 ```
 
 
+### initial comment by Savaş şener
+
+```
+Savaş şener this is banding effect.....coming from screw and rails...
+due the low quality of machine.....
+you need to change screw with ball mils and rails with linear rails....
+```
+
 ### ball spring plunger screws
 <http://www.swmanufacturing.com/parts-catalog/spring-loaded-devices/ball-spring-plungers/>
