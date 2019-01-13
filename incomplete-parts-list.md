@@ -81,4 +81,4 @@ Select the micro usb variant.  $2-$3
 ### Relay on custom Kudo power distribution board
 <https://www.amazon.com/Baomain-Power-JQC-3F-240VAC-125VAC/dp/B01I90H47O>
 
-12VDC 10A/125VAC 7A/250VAC 30VDC 5 for $5
+12VDC 10A/125VAC 7A/250VAC 30VDC SPST(?) 5 for $5
