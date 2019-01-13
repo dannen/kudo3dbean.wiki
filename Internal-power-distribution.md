@@ -77,7 +77,7 @@ Red, nothing, Blue, Green, nothing, Black.
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/29.jpg">
 
-Powered by USB 2.0 from Raspberry Pi board.
+Powered by USB 2.0 from Raspberry Pi board. Any USB port will do.
 
 ## Raspberry Pi
 
