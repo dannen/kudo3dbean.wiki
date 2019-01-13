@@ -1,0 +1,15 @@
+## Wobble Fix
+
+### comments from Facebook group
+```
+I was able to solve these z wobble problem!
+But with some crazy modifications.
+
+Turns out that the cause of this wobbles is because the arm ,where the build plate is mounted on, moves easily left and right. Calibrate the linear guide was without success or made it worst.
+So I changed 2 screws (hoping the remaining 2 will be good enough) with locking screws. To protect the linear unit I used some thin steel band. Then I tightened the screws to the linear unit. Strong enough that it won't move left/right but not so strong that the rail can't move up and down.
+This was just a quick action to see if this will help. For the future I will use some special,screws with a spring-mounted ball on top. I will drill some new holes for the build plate holder and use 4 of them.
+```
+
+
+
+<http://www.swmanufacturing.com/parts-catalog/spring-loaded-devices/ball-spring-plungers/>
