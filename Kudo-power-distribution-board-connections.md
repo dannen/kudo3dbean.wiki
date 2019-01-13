@@ -1,6 +1,7 @@
 ### power distribution board
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/40.jpg">
 
 A) 12V input and rear power button
 
@@ -28,8 +29,8 @@ Blue)
 Green)
 
 ## RAMPS 1.4 board
-<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/35.jpg">
-<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/27.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/25.jpg">
 
 D8)  Unused
 
@@ -37,8 +38,7 @@ D9) Port E on Kudo Power Distribution Block
 
 D10) Both fans, assume 12V
 
-<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/27.jpg">
-<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/25.jpg">
+
 Z controller
 
 1B) Red
