@@ -3,9 +3,10 @@
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/40.jpg">
 
-4 color) Power Conditioner?
+
 
 <table>
+<tr>4 color) Power Conditioner?</tr>
 <tr><td>
 A) 12V input and rear power button
 </td><td>
