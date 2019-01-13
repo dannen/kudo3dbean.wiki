@@ -76,10 +76,10 @@ $2 (1 Pcs)
 ### RCNUN 12V - 5V 15W DC-DC convertor
 <https://www.aliexpress.com/store/product/High-Quality-12V-to-5V-3A-15W-DC-DC-Converter-Buck-Module-Power-Supply-Regulator-for/1725318_32782801858.html?spm=2114.12010612.8148356.10.b97991fdtpBRRW>
 
-Select the micro usb variant.  $2-$3
+$2 - $3 Select the micro usb variant.
 
 ### Relay on custom Kudo power distribution board
 <https://www.amazon.com/GUWANJI-JQC-3F-250VAC-28VDC-Electromagnetic/dp/B01I9CVXR4>
 
-12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom) 5 for $5
+5 for $5 12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom)
 <https://www.datasheet.live/index.php?title=Special:PdfViewer&url=https%3A%2F%2Fpdf.datasheet.live%2F979be2d6%2Fshenle-relays.com%2FJQC-3F.pdf>
