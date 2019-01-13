@@ -6,19 +6,20 @@
 4 color) Power Conditioner?
 
 <table>
-<td>
+<tr><td>
 A) 12V input and rear power button
-</td><td>
-B) RC NUN 12V input
 </td><td>
 C) Right side of RAMPS power input
 </td><td>
+E) Port D9 on RAMPS board
+</td><td></tr>
+<tr><td>
+B) RC NUN 12V input
+</td><td>
 D) Front Panel green LED
 </td><td>
-E) Port D9 on RAMPS board
-</td><td>
 F) UV LEDs
-</td></table>
+</td></tr></table>
 
 
 ## Power conditioner block
