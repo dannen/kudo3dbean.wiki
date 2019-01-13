@@ -51,6 +51,8 @@ Z+) Z Axis Detection Board (S|-|+)
 ## Z Axis Detection Board
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/50.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/47.jpg">
+(top right)
 
 ## Z axis stepper motor
 
