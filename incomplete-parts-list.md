@@ -1,6 +1,6 @@
 ## Parts List
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/43.jpg">
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/42.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/43.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/42.jpg">
 ### Polo A4988 Stepper Motor Drivers
 
 $8 + $4 shipping
@@ -18,7 +18,7 @@ $11
 <https://www.amazon.com/gp/product/B0794YN8XK/>
 
 ### ARDUINO Mega 2560 Rev. 3 (Upgraded part)
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/29.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/29.jpg">
 
 $28
 <https://www.amazon.com/gp/product/B0046AMGW0/>
@@ -27,7 +27,7 @@ $46
 <https://www.sparkfun.com/products/11061>
 
 ### Raspberry Pi 3 B+ (Upgraded part)
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/22.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/22.jpg">
 
 $39
 <https://www.amazon.com/gp/product/B07BDR5PDW/>
@@ -58,7 +58,7 @@ $2 (1 Pcs)
 
 
 ### HDMI to DSI board (Toshiba TC358870 chip)
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/51.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/51.jpg">
 <https://toshiba.semicon-storage.com/info/docget.jsp?did=28743&prodName=TC358870XBG>
 
 <https://toshiba.semicon-storage.com/us/product/assp/interface-bridge/detail.TC358870XBG.html>
@@ -77,13 +77,13 @@ $2 (1 Pcs)
 ---
 
 ### RCNUN 12V - 5V 15W DC-DC converter
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/35.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/35.jpg">
 <https://www.aliexpress.com/store/product/High-Quality-12V-to-5V-3A-15W-DC-DC-Converter-Buck-Module-Power-Supply-Regulator-for/1725318_32782801858.html?spm=2114.12010612.8148356.10.b97991fdtpBRRW>
 
 $2 - $3 Select the micro usb variant.
 
 ### Relay on custom Kudo power distribution board
-<img src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
 <https://www.amazon.com/GUWANJI-JQC-3F-250VAC-28VDC-Electromagnetic/dp/B01I9CVXR4>
 
 $5 (5pcs) 12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom)
