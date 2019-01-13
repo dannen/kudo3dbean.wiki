@@ -21,7 +21,7 @@ D) Front Panel green LED
 </td><td>
 F) UV LEDs
 </td></tr></table>
-
+<br>
 
 ## Power conditioner block
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/28.jpg">
