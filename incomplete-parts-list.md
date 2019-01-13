@@ -35,10 +35,9 @@ $35
 $40
 <https://www.sparkfun.com/products/14643>
 
-$6
 ### Kingston 32GB MicroSD card (Upgraded part)
 
-<https://www.amazon.com/gp/product/B079GTYCW4/>
+$6 <https://www.amazon.com/gp/product/B079GTYCW4/>
 
 ###  Male 2.54mm header pins
 
