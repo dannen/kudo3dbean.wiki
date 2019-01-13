@@ -15,7 +15,7 @@ C) Right side of RAMPS power input
 E) Port D9 on RAMPS board
 </td><td></tr>
 <tr><td>
-B) RC NUN 12V input
+B) RC-NUN 12V input
 </td><td>
 D) Front Panel green LED
 </td><td>
@@ -72,3 +72,22 @@ Red, nothing, Blue, Green, nothing, Black.
 ## UV LED Power Input
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/44.jpg">
+
+## Arduino MEGA 2560 power
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/29.jpg">
+
+Powered by USB 2.0 from Raspberry Pi board.
+
+## Raspberry Pi
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/14.jpg">
+
+Powered by Micro USB cable from RC-NUN Board.
+
+# HDMI to DSi Adapter board
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/19.jpg">
+
+Powered by Micro USB cable from RC-NUN Board.
+
