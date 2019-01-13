@@ -1,6 +1,6 @@
 ## Wobble Fix
 
-### comments from Facebook group
+### Frank Eilers comments from Facebook group
 ```
 I was able to solve these z wobble problem!
 But with some crazy modifications.
@@ -21,7 +21,11 @@ I will drill some new holes for the build plate holder and use 4 of them.
 ```
 
 
-### initial comment by Savaş şener
+### Frank Eilers initial thread with comment by Savaş şener
+
+```
+Lines. But only on one side. Any Ideas why. Can‘t be the rail or lead screw. Screen? Software?🤔
+```
 
 ```
 Savaş şener this is banding effect.....coming from screw and rails...
