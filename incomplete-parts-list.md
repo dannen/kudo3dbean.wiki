@@ -1,7 +1,8 @@
 ## Parts List
+
+### Polo A4988 Stepper Motor Drivers
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/43.jpg">
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/42.jpg">
-### Polo A4988 Stepper Motor Drivers
 
 $8 + $4 shipping
 <https://www.pololu.com/product/1182>
@@ -14,32 +15,28 @@ $6 + $9 shipping
 
 ### RAMPS 1.6 Board (Upgrade from 1.4)
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/27.jpg">
-$11
-<https://www.amazon.com/gp/product/B0794YN8XK/>
+
+$11 <https://www.amazon.com/gp/product/B0794YN8XK/>
 
 ### ARDUINO Mega 2560 Rev. 3 (Upgraded part)
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/29.jpg">
 
-$28
-<https://www.amazon.com/gp/product/B0046AMGW0/>
+$28 <https://www.amazon.com/gp/product/B0046AMGW0/>
 
-$46
-<https://www.sparkfun.com/products/11061>
+$46 <https://www.sparkfun.com/products/11061>
 
 ### Raspberry Pi 3 B+ (Upgraded part)
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/22.jpg">
 
-$39
-<https://www.amazon.com/gp/product/B07BDR5PDW/>
+$39 <https://www.amazon.com/gp/product/B07BDR5PDW/>
 
-$35
-<https://www.adafruit.com/product/3775>
+$35 <https://www.adafruit.com/product/3775>
 
-$40
-<https://www.sparkfun.com/products/14643>
+$40 <https://www.sparkfun.com/products/14643>
 
 ### Kingston 32GB MicroSD card (Upgraded part)
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/17.jpg">
+
 $6 <https://www.amazon.com/gp/product/B079GTYCW4/>
 
 ###  Male 2.54mm header pins
@@ -70,6 +67,7 @@ $2 (1 Pcs)
 
 ### LCD Sharp Display LS055R1SX04
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/33.jpg">
+
 <http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html>
 
 ### Similar UV LEDs
@@ -79,12 +77,14 @@ $2 (1 Pcs)
 
 ### RCNUN 12V - 5V 15W DC-DC converter
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/35.jpg">
+
 <https://www.aliexpress.com/store/product/High-Quality-12V-to-5V-3A-15W-DC-DC-Converter-Buck-Module-Power-Supply-Regulator-for/1725318_32782801858.html?spm=2114.12010612.8148356.10.b97991fdtpBRRW>
 
 $2 - $3 Select the micro usb variant.
 
 ### Relay on custom Kudo power distribution board
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
+
 <https://www.amazon.com/GUWANJI-JQC-3F-250VAC-28VDC-Electromagnetic/dp/B01I9CVXR4>
 
 $5 (5pcs) 12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom)
