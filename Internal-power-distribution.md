@@ -15,7 +15,7 @@ C) Right side of RAMPS power input
 E) Port D9 on RAMPS board
 </td><td></tr>
 <tr><td>
-B) RC-NUN 12V input
+B) RCNUN 12V input
 </td><td>
 D) Front Panel green LED
 </td><td>
@@ -81,13 +81,20 @@ Powered by USB 2.0 from Raspberry Pi board.
 
 ## Raspberry Pi
 
-<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/14.jpg">
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/47.jpg">
 
-Powered by Micro USB cable from RC-NUN Board.
+Powered by Micro USB cable from RCNUN Board.
 
-# HDMI to DSi Adapter board
+## HDMI to DSi Adapter Board
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/19.jpg">
 
-Powered by Micro USB cable from RC-NUN Board.
+Powered by Micro USB cable from RCNUN Board.
 
+## RCNUN 12V - 5V Converter
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/35.jpg">
+
+Powered by 12V port B on Power Distribution Block
+
+Output to Raspberry Pi and HDMI to DSi Adapter Board.
