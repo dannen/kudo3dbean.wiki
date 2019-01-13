@@ -30,16 +30,16 @@ Red) 12V +
 
 Black) 12V - (ground)
 
-Blue) 
+Blue) ?
 
-Green)
+Green) ?
 
 ## RAMPS 1.4 board
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/27.jpg">
 
-D8)  Unused
+D8) Unused
 
-D9) Port E on Kudo Power Distribution Block
+D9) Port E on Power Distribution Block
 
 D10) Both fans, assume 12V
 
@@ -61,10 +61,14 @@ Z+) Z Axis Detection Board (S|-|+)
 
 (top right)
 
-## Z axis stepper motor
+## Z Axis Stepper Motor
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/47.jpg">
 
 ### Inputs left to right
 
-Red, nothing, blue, green, nothing, black.
+Red, nothing, Blue, Green, nothing, Black.
+
+## UV LED Power Input
+
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/44.jpg">
