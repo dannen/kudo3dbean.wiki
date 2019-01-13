@@ -1,4 +1,4 @@
-### power distribution board
+### Power Distribution Board
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/40.jpg">
