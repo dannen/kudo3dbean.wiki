@@ -13,7 +13,7 @@ $6 + $9 shipping
 <https://www.amazon.com/Pololu-A4988-Stepper-Motor-Driver/dp/B007MX9LVW/>
 
 ### RAMPS 1.6 Board (Upgrade from 1.4)
-
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/27.jpg">
 $11
 <https://www.amazon.com/gp/product/B0794YN8XK/>
 
@@ -39,7 +39,7 @@ $40
 <https://www.sparkfun.com/products/14643>
 
 ### Kingston 32GB MicroSD card (Upgraded part)
-
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/17.jpg">
 $6 <https://www.amazon.com/gp/product/B079GTYCW4/>
 
 ###  Male 2.54mm header pins
@@ -69,6 +69,7 @@ $2 (1 Pcs)
 <https://www.alibaba.com/product-detail/3840-2160-4K-HDMI-to-DSI_60706236703.html?spm=a2700.7724838.2017115.252.7fab5aaa0O7YGR>
 
 ### LCD Sharp Display LS055R1SX04
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/33.jpg">
 <http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html>
 
 ### Similar UV LEDs
