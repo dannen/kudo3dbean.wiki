@@ -3,19 +3,26 @@
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/40.jpg">
 
-A) 12V input and rear power button
-
-B) RC NUN 12V input
-
-C) Right side of RAMPS power input
-
-D) Front Panel green LED
-
-E) Port D9 on RAMPS board
-
-F) UV LEDs
-
 4 color) Power Conditioner?
+
+<table>
+<tr>
+<td>
+A) 12V input and rear power button
+</td><td>
+B) RC NUN 12V input
+</td></tr>
+<tr><td>
+C) Right side of RAMPS power input
+</td><td>
+D) Front Panel green LED
+</td></tr>
+<tr><td>
+E) Port D9 on RAMPS board
+<tr><td>
+F) UV LEDs
+</td></tr></table>
+
 
 ## Power conditioner block
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/28.jpg">
@@ -52,6 +59,7 @@ Z+) Z Axis Detection Board (S|-|+)
 
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/50.jpg">
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/47.jpg">
+
 (top right)
 
 ## Z axis stepper motor
