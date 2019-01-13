@@ -25,6 +25,7 @@ $46
 <https://www.sparkfun.com/products/11061>
 
 ### Raspberry Pi 3 B+ (Upgraded part)
+<img src="https://github.com/dannen/kudo3dbean/blob/master/images/22.jpg">
 
 $39
 <https://www.amazon.com/gp/product/B07BDR5PDW/>
