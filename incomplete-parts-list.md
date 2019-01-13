@@ -77,3 +77,8 @@ $2 (1 Pcs)
 <https://www.aliexpress.com/store/product/High-Quality-12V-to-5V-3A-15W-DC-DC-Converter-Buck-Module-Power-Supply-Regulator-for/1725318_32782801858.html?spm=2114.12010612.8148356.10.b97991fdtpBRRW>
 
 Select the micro usb variant.  $2-$3
+
+### Relay on custom Kudo power distribution board
+<https://www.amazon.com/Baomain-Power-JQC-3F-240VAC-125VAC/dp/B01I90H47O>
+
+12VDC 10A/125VAC 7A/250VAC 30VDC
