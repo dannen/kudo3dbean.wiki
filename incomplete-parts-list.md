@@ -93,3 +93,4 @@ $5 (5pcs) 12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom)
 ### 120V to 12V power supply
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/32.jpg">
 
+<https://www.amazon.ca/gp/product/B0776R4SPT/>
