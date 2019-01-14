@@ -89,3 +89,7 @@ $2 - $3 Select the micro usb variant.
 
 $5 (5pcs) 12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom)
 <https://www.datasheet.live/index.php?title=Special:PdfViewer&url=https%3A%2F%2Fpdf.datasheet.live%2F979be2d6%2Fshenle-relays.com%2FJQC-3F.pdf>
+
+### 120V to 12V power supply
+<img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/32.jpg">
+
