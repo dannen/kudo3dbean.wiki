@@ -9,7 +9,7 @@ Turns out that the cause of this wobbles is because the arm,
 where the build plate is mounted on, moves easily left and right.
 Calibrate the linear guide was without success or made it worse.
 
-So I changed 2 screws (hoping the remaining 2 will be good enough)
+So I changed 2 [M5x20] screws (hoping the remaining 2 will be good enough)
 with locking screws. To protect the linear unit I used some thin
 steel band. Then I tightened the screws to the linear unit.
 Strong enough that it won't move left/right but not so strong that the
@@ -36,3 +36,21 @@ you need to change screw with ball mils and rails with linear rails....
 
 ### ball spring plunger screws
 <http://www.swmanufacturing.com/parts-catalog/spring-loaded-devices/ball-spring-plungers/>
+
+## Before Photos
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/before1.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/before2.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/before3.jpg">
+
+## After Photos
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/after1.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/after2.jpg">
+
+## Modification Photos
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/replacescrews.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/addsheetmetal.jpg">
+
+## Ball and Spring Screws
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/ballandspring2.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/ballandspring.jpg">
+
