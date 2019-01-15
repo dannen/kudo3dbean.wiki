@@ -36,6 +36,8 @@ you need to change screw with ball mils and rails with linear rails....
 
 ### ball spring plunger screws
 <http://www.swmanufacturing.com/parts-catalog/spring-loaded-devices/ball-spring-plungers/>
+$21 (100pcs) <https://www.amazon.com/Wkooa-Roller-Screw-Stainless-Socket/dp/B07LDBSSSD/>
+
 
 ## Before Photos
 <img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/before1.jpg">
