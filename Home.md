@@ -12,7 +12,7 @@
 ### Comparing the OS with Octoprint
 <https://github.com/dannen/kudo3dbean/wiki/Comparing-the-OS-with-Octoprint>
 
-### My Incomplete Parts List
+### Incomplete Parts List
 <https://github.com/dannen/kudo3dbean/wiki/incomplete-parts-list>
 
 ### Internal Power Distribution
