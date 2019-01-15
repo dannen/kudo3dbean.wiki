@@ -47,6 +47,12 @@
 ### Sway Fix by Frank Eilers
 <https://github.com/dannen/kudo3dbean/wiki/sway-fix-by-Frank-Eilers>
 
+
+### Een Gambo Extended the MicroSD Card Slot to the front of the Case
+<https://www.ebay.com/itm/173198380715>
+$8 <https://www.amazon.com/LANMU-Extension-Extender-MicroSDHC-Raspberry/dp/B01D9J8KQE/>
+
+
 ## Kudo3d Bean instructional videos
 
 ### Unboxing
