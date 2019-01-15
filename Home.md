@@ -44,7 +44,7 @@
 ### Using NanoDLP with Kudo3dBean by Oliv Coliv
 <https://drive.google.com/open?id=1FLML3OXMy54TMV-gTaXQrq_6s3zyQAf->
 
-### Sway Fix
+### Sway Fix by Frank Eilers
 <https://github.com/dannen/kudo3dbean/wiki/sway-fix-by-Frank-Eilers>
 
 ## Kudo3d Bean instructional videos
