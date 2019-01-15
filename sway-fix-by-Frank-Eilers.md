@@ -53,3 +53,6 @@ you need to change screw with ball mils and rails with linear rails....
 ## Ball and Spring Screws
 <img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/ballandspring2.jpg">
 <img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/ballandspring.jpg">
+
+
+Photos by Frank Eilers, used with permission.
