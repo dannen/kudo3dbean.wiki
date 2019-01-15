@@ -183,6 +183,9 @@
 ### Gambino37's Vat Cover for the Bean
 <https://www.thingiverse.com/thing:3326261>
 
+## pre-sliced sample file
+<https://github.com/dannen/kudo3dbean/wiki/unnamed-test-figure>
+
 ## Printing with resin
 
 <https://github.com/dannen/kudo3dbean/wiki/printing-with-resin>
