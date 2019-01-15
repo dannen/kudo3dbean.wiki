@@ -38,19 +38,18 @@ you need to change screw with ball mils and rails with linear rails....
 <http://www.swmanufacturing.com/parts-catalog/spring-loaded-devices/ball-spring-plungers/>
 
 ## Before Photos
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/before1.jpg">
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/before2.jpg">
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/before3.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/before1.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/before2.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/before3.jpg">
 
 ## After Photos
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/after1.jpg">
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/after2.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/after1.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/after2.jpg">
 
 ## Modification Photos
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/replacescrews.jpg">
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/addsheetmetal.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/replacescrews.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/addsheetmetal.jpg">
 
 ## Ball and Spring Screws
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/ballandspring2.jpg">
-<img width=640 src="https://github.com/dannen/kudo3dbean/images/sway_fix/ballandspring.jpg">
-
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/ballandspring2.jpg">
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/sway_fix/ballandspring.jpg">
