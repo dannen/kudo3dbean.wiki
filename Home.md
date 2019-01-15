@@ -34,7 +34,7 @@
 
 <https://www.nanodlp.com/>
 
-### Nikos Natsios Nanodlp OS swap post:
+### Nikos Natsios nanoBean
 <https://github.com/NNatsios/nanoBean>
 
 <https://www.facebook.com/groups/795601913965830/permalink/974946309364722/>
