@@ -12,6 +12,12 @@
 ### Comparing the OS with Octoprint
 <https://github.com/dannen/kudo3dbean/wiki/Comparing-the-OS-with-Octoprint>
 
+### My Incomplete Parts List
+<https://github.com/dannen/kudo3dbean/wiki/incomplete-parts-list>
+
+### Internal Power Distribution
+<https://github.com/dannen/kudo3dbean/wiki/Internal-power-distribution>
+
 ## Links
 
 ### James Kao's videos on his Kudo3d Bean
