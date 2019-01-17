@@ -13,4 +13,64 @@ cd /boot
 nano nanodlp-wifi.txt
 ```
 
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
 
+## Uncomment the following section to setup wifi connection
+## You can have more than one wifi network
+network={
+   ssid="Wifi Name/SSID"
+   psk="Password"
+}
+```
+
+I saved that file and rebooted.  
+
+```
+sync
+sync
+sync
+reboot
+```
+
+I then logged into my wifi router and found that the Kudo3dBean was listed in my network map.  I unplugged the ethernet cable and connected to the webpage.
+
+I followed Nikos' <a href="https://github.com/NNatsios/nanoBean/blob/nanoBean/NanoBean%20Conversion%20guide%20V1.1.pdf">instructions</a> from his <a href="https://github.com/NNatsios/nanoBean">github page</a>
+
+I grabbed the <a href="https://github.com/NNatsios/nanoBean/blob/nanoBean/setup_nanobean_2018-12-02.json">setup_nanobean_2018-12-02.json</a> Bean configuration and applied it as per the instructions.
+
+Then I grabbed the three <a href="https://github.com/NNatsios/nanoBean/tree/nanoBean/Resin%20Profiles">resin profiles</a> and applied them as per the instructions.
+
+I noticed at the top right corner that an update was available to nanoDLP so I clicked it and let the software upgrade itself.  I then rebooted the host and reconnected.
+
+I haven't updated the Arduino Mega 2560 yet with the modified <a href="https://github.com/NNatsios/nanoBean/blob/nanoBean/Marlin20180108/Marlin_main.cpp">Marlin_main.cpp</a> file but I'll do that soon.
+
+Everything seems to be functional so far.
+
+---
+
+## Imaging a working system
+
+Now that I am certain everything works as I'd like it, I shut everything down, removed the microSD card, and placed it in an sd card reader on my linux box.  The partitions mounted automatically so I was able to change into the /boot partition and edit the nanodlp-wifi.txt file to be generic, removing my information.
+
+I looked around and found the machine and resin profiles in /home/pi/printer/db.  They matched what I'd uploaded earlier from Nikos' github.
+
+```
+db/machine.json
+db/profiles.json
+```
+
+
+Then I went into /var/log and zero'd out all of the log files.  We don't really need old logs so this will save space.  I then went into /boot and /rootfs respectively and created a "remove" file containing nothing but zeros in order to erase all of the empty disk space.  This should make everything compress nicely.
+
+I dug around a bit to make sure any of my personal information (wifi creds) were no longer on the filesystem and then I umounted both partitions.
+
+Using the command "fdisk -l /dev/sdc" I probed the microSD card for the partition locations and size.  Based on that output, I executed the following command to create and iso from the microSD card.
+
+```
+dd if=/dev/sdc bs=4k of=/media/nanobean.iso bs=512 count=3911680 conv=sparse
+```
+The block count on the card was 512 and the ending sector of the rootfs partition was 3911679 so I added 1 to that and created the disk image slightly larger than the contents of the disk.  I didn't care about any empty space on the microSD card because I had not yet expanded the disk space on the card.  The conv=sparse option told dd to ignore any sectors on the image with zeros in them.
+
+Then I executed "zip nanobean.iso.zip nanobean.iso".  This took the image down from ~1.2GB to 458MB.
