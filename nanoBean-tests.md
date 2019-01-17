@@ -74,3 +74,19 @@ dd if=/dev/sdc bs=4k of=/media/nanobean.iso bs=512 count=3911680 conv=sparse
 The block count on the card was 512 and the ending sector of the rootfs partition was 3911679 so I added 1 to that and created the disk image slightly larger than the contents of the disk.  I didn't care about any empty space on the microSD card because I had not yet expanded the disk space on the card.  The conv=sparse option told dd to ignore any sectors on the image with zeros in them.
 
 Then I executed "zip nanobean.iso.zip nanobean.iso".  This took the image down from ~1.2GB to 458MB.
+
+I've uploaded the image to google drive here:
+<https://drive.google.com/open?id=1AFeZXlocqfSGn6ymTqyJt_zKQE08Wy33>nanodlp.iso.zip</a>
+
+I've created an md5sum checksum file to make sure you get the exact, complete image.  It is stored in the kudo3dbean github files folder and available here:
+<https://github.com/dannen/kudo3dbean/blob/master/files/nanoBean.iso.zip.md5sum>
+
+Issue the following command (in *nix) to verify your image
+```
+md5sum nanodlp.iso.zip
+```
+
+Your output should match the checksum above.
+
+In case you'd like to verify that there are no viruses or malware on the image, I've checked it against virustotal.  You can read the results here:
+<https://www.virustotal.com/en/url/3295df9ad9221deeb692650dd061528a6b869a4623cee5cedd58adaa179e6dca/analysis/1547692445/?>
