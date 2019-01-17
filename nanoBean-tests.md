@@ -36,6 +36,8 @@ reboot
 
 I then logged into my wifi router and found that the Kudo3dBean was listed in my network map.  I unplugged the ethernet cable and connected to the webpage.
 
+<img width=640 src="https://github.com/dannen/kudo3dbean/blob/master/images/nanoBean_top.png">
+
 I followed Nikos' <a href="https://github.com/NNatsios/nanoBean/blob/nanoBean/NanoBean%20Conversion%20guide%20V1.1.pdf">instructions</a> from his <a href="https://github.com/NNatsios/nanoBean">github page</a>
 
 I grabbed the <a href="https://github.com/NNatsios/nanoBean/blob/nanoBean/setup_nanobean_2018-12-02.json">setup_nanobean_2018-12-02.json</a> Bean configuration and applied it as per the instructions.
