@@ -90,3 +90,25 @@ Your output should match the checksum above.
 
 In case you'd like to verify that there are no viruses or malware on the image, I've checked it against virustotal.  You can read the results here:
 <https://www.virustotal.com/en/url/3295df9ad9221deeb692650dd061528a6b869a4623cee5cedd58adaa179e6dca/analysis/1547692445/?>
+
+
+---
+
+## Installing it
+
+I use unix so I took a new microSD card, installed it in my card reader, and plugged that into my linux box.  I ran "gparted /dev/sdc" and erased all partition information on that card.  I issued the following command to extract the image from the zip file onto my microSD card.
+
+```
+unzip nanodlp.iso.zip
+dd if=./nanodlp.iso of=/dev/sdc
+```
+
+Afterwards, I took the card out of the reader, put it back into the reader, and linux automounted the /boot and /rootfs partitions under my /media partition.  I changed into /boot, edited the nanodlp-wifi.txt, put my SSID and credentials back into the file, and saved the file.  I unmounted both partitions, removed the card from my reader, installed it in the RaspberryPi in my kudo3dBean and powered on the Bean.  Everything worked.  I could see the Bean on the wifi network and I could talk to the nanodlp web interface on the Bean.
+
+---
+
+## Disclaimer
+
+I take no personal responsibility for your hardware if you use this image.  Everything you do is on you, not me.   That said, this image is a complete, working nanodlp (nanoBean) installation that was updated as of 2019-01-16.
+
+You will need to update your Arduino Mega 2560 as per Nikos' instructions to enable your Kudo3dBean to print properly.
