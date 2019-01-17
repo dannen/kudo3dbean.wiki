@@ -18,6 +18,9 @@
 ### Internal Power Distribution
 <https://github.com/dannen/kudo3dbean/wiki/Internal-power-distribution>
 
+### Trying nanoBean for myself
+<https://github.com/dannen/kudo3dbean/wiki/nanoBean-tests>
+
 ## Links
 
 ### James Kao's videos on his Kudo3d Bean
