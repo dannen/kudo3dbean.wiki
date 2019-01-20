@@ -1,3 +1,11 @@
+## Total cost
+
+### excluding HDMI - DSI, lcd screen, screws, case, teflon film, tray, z-axis apparatus, metal case
+
+$152 USD
+
+---
+
 ## Parts List
 
 ### Polo A4988 Stepper Motor Drivers
