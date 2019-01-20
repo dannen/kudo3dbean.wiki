@@ -10,14 +10,14 @@
 <tr><td>
 A) 12V input and rear power button
 </td><td>
-C) Right side of RAMPS power input
+C) 12V Right side of RAMPS power input
 </td><td>
 E) Port D9 on RAMPS board
 </td><td></tr>
 <tr><td>
-B) RCNUN 12V input
+B) 12V RCNUN input
 </td><td>
-D) Front Panel green LED
+D) 12V Front Panel green LED
 </td><td>
 F) UV LEDs
 </td></tr></table>
