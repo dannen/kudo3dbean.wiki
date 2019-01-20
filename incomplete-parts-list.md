@@ -2,6 +2,8 @@
 
 ### excluding HDMI - DSI, lcd screen, screws, case, teflon film, tray, z-axis apparatus, metal case
 
+## Total cost $220 USD (Using alternate display listed below)
+
 ---
 
 ## Parts List
@@ -75,6 +77,10 @@ $2 (1 Pcs)
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/33.jpg">
 
 <http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html>
+
+
+### Alternative LCD + HDMI adapter board
+$68 <https://www.aliexpress.com/item/5-5-inch-1440P-lcd-display-monitor-2560x1440-LS055R1SX04-Panel-with-HDMI-drive-board-for-diy/32828850948.html>
 
 ### Similar UV LEDs
 <https://www.aliexpress.com/item/3W-3535-10W-5050-SemiLEDs-Led-UV-Purple-365nm-405nm-420nm-Lamp-Light-Diode-LED-phosphor/32950794604.html>
