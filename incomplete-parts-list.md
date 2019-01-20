@@ -80,7 +80,7 @@ $2 (1 Pcs)
 
 <https://www.aliexpress.com/store/product/High-Quality-12V-to-5V-3A-15W-DC-DC-Converter-Buck-Module-Power-Supply-Regulator-for/1725318_32782801858.html?spm=2114.12010612.8148356.10.b97991fdtpBRRW>
 
-$2 - $3 Select the micro usb variant with two use connector output.
+$2 - $3 Select the micro usb variant with two usb connector output.
 
 ### Relay on custom Kudo power distribution board
 <img width=320 src="https://github.com/dannen/kudo3dbean/blob/master/images/39.jpg">
