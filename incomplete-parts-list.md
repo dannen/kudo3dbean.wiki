@@ -1,8 +1,6 @@
-## Total cost
+## Total cost $152 USD
 
 ### excluding HDMI - DSI, lcd screen, screws, case, teflon film, tray, z-axis apparatus, metal case
-
-$152 USD
 
 ---
 
