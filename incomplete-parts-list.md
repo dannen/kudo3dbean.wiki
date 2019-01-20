@@ -1,8 +1,8 @@
-## Total cost $152 USD
+## Total cost $160 USD
 
-### excluding HDMI - DSI, lcd screen, screws, case, teflon film, tray, z-axis apparatus, metal case
+### excluding HDMI - DSI, lcd screen, screws, case, tray, z-axis apparatus, metal case
 
-## Total cost $220 USD (Using alternate display listed below)
+## Total cost $228 USD (Using alternate display listed below)
 
 ---
 
@@ -123,3 +123,6 @@ Pitch of Screw: 2mm
 Wiring length: 300mm
 Notice: Black wire connect A+ ，Green A- , Red B+ , Blue B-
 ```
+
+### FEP (Teflon) Film
+$8 (1 pcs) <https://www.ebay.com/i/323538081213?chn=ps>
