@@ -102,22 +102,12 @@ $19 <https://www.amazon.com/SUPERNIGHT-Converter-Switching-5-5x2-1MM-Connector/d
 $10 <http://www.youngdl.com/stepper-motor-c-1_12_13/stepper-motor-3d-printer-use-42-leading-screw-tr88p2-p-5.htm>
 
 ```
-Model Name:SL42STH40-1504A-230 Stepper Motor 3D printer use 42 Motor With Leading Screw Tr8*8(p2)
-
-Output Shaft:Tr8*8 Leading Screw
-
+Model Name: SL42STH40-1504A-230 Stepper Motor 3D printer use 42 Motor With Leading Screw Tr8*8(p2)
+Output Shaft: Tr8*8 Leading Screw
 Black electrophoretic cover
-
-Type:Interstitials
-
-Guide Length:2mm
-
-Pitch of Screw:2mm
-
-Wiring length:300mm
-
-Dupont Line
-Drawing for your referance:
-
-Notice:Black wire connect A+ ，Green A- , Red B+ , Blue B-
+Type: Interstitials
+Guide Length: 2mm
+Pitch of Screw: 2mm
+Wiring length: 300mm
+Notice: Black wire connect A+ ，Green A- , Red B+ , Blue B-
 ```
