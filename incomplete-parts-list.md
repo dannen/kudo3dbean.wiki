@@ -1,8 +1,8 @@
-## Total cost $168 USD
+## Total cost $173 USD
 
 ### excluding HDMI - DSI, lcd screen, screws, case, tray, z-axis apparatus, metal case
 
-## Total cost $236 USD (Using alternate display listed below)
+## Total cost $241 USD (Using alternate display listed below)
 
 ---
 
@@ -129,3 +129,6 @@ $8 (1 pcs) <https://www.ebay.com/i/323538081213?chn=ps>
 
 ### Flat HDMI cable with 90 Deg Type A connector
 $8 <https://www.amazon.com/Cable-Matters-Right-Angle-Degree/dp/B00BBF2FR4>
+
+### USB Cable A to B 1.5'
+$5 <https://www.amazon.com/Monoprice-1-5-Feet-24AWG-Plated-105436/dp/B009GUVZOK/>
