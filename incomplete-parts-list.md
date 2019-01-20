@@ -95,3 +95,7 @@ $5 (5pcs) 12VDC 10A/125VAC 7A/250VAC 30VDC SPDT (5 pins on bottom)
 
 $19 <https://www.amazon.com/SUPERNIGHT-Converter-Switching-5-5x2-1MM-Connector/dp/B00KW193IM>
 <https://www.amazon.ca/gp/product/B0776R4SPT/> Canada $28CDN
+
+### Stepper Motor and Screw
+<img width=320 src="http://www.youngdl.com/bmz_cache/9/42stepper-motor.image.550x530.jpg">
+<http://www.youngdl.com/stepper-motor-c-1_12_13/stepper-motor-3d-printer-use-42-leading-screw-tr88p2-p-5.htm>
