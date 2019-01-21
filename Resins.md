@@ -3,8 +3,11 @@
 ### Kudo3d
 <https://www.kudo3d.com/product-category/resin/bean-resin/>
 
-#### Technical Spreadsheet
+#### Resins Spreadsheet
 <https://docs.google.com/spreadsheets/d/1Sufz0dEK4z4BbmC8kl_0MWHGGzUB_a5sKsCjEZ7gu-E/edit?usp=sharing>
+
+#### Kudo safety and technical datasheets
+<https://github.com/dannen/kudo3dbean/tree/master/files/kudo_data_sheets>
 
 ---
 
