@@ -43,6 +43,9 @@
 
 <https://www.formware.co/slicer>
 
+### Master List of Slicing and Layout Software
+<https://docs.google.com/spreadsheets/d/1wZFdewMztEp_1RPubQw_8UdIZK7Z2oIWxByVpAPAfXI/edit#gid=0>
+
 <https://www.nanodlp.com/>
 
 ### Nikos Natsios nanoBean
