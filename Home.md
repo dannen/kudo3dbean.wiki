@@ -33,6 +33,8 @@
 
 <https://www.chitubox.com/>
 
+<https://github.com/Photonsters/Slicer>
+
 <https://octoprint.org/>
 
 <https://www.wanhaouniversity.com/>
