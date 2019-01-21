@@ -11,6 +11,11 @@
 
 ---
 
+### Anycubic Photon Resin Settings
+<https://docs.google.com/spreadsheets/d/1crvzMnt_8NJXAsABinoIhcOjE8l3h7s0L82Zlh1vkL8/edit#gid=0>
+
+---
+
 ### 3d Jake
 <https://www.3djake.com/resin>
 
