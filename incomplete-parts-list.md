@@ -78,6 +78,8 @@ $2 (1 Pcs)
 
 <http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html>
 
+<https://twitter.com/GrahamAtlee/status/1104785305721282564>
+
 
 ### Alternative LCD + HDMI adapter board
 $68 <https://www.aliexpress.com/item/5-5-inch-1440P-lcd-display-monitor-2560x1440-LS055R1SX04-Panel-with-HDMI-drive-board-for-diy/32828850948.html>
