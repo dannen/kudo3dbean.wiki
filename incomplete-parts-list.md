@@ -78,7 +78,7 @@ $2 (1 Pcs)
 
 <http://www.panelook.com/LS055R1SX04_SHARP_5.5_LCM_overview_22760.html>
 
-<https://twitter.com/GrahamAtlee/status/1104785305721282564>
+<https://www.aliexpress.com/item/EastVita-5-5-inch-LS055R1SX04-2K-LCD-Screen-with-Tempered-Glass-Protector-Protective-film-Assembly-3D/32953939095.html>
 
 
 ### Alternative LCD + HDMI adapter board
