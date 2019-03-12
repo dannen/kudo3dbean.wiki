@@ -1,6 +1,6 @@
-## Total cost $173 USD
+## Total cost $200 USD
 
-### excluding HDMI - DSI, lcd screen, screws, case, tray, z-axis apparatus, metal case, UV LEDs, heatsink for LEDs, cooling fans, power switch, barrel adapter for power, wire and connectors.
+### excluding HDMI - DSI, screws, case, tray, z-axis apparatus, metal case, UV LEDs, heatsink for LEDs, cooling fans, power switch, barrel adapter for power, wire and connectors.
 
 ## Total cost $241 USD (Using alternate display listed below)
 
